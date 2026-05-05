@@ -1,0 +1,6 @@
+Looking in indexes: https://pypi.tuna.tsinghua.edu.cn/simple
+Collecting absl-py==2.4.0
+  Downloading absl_py-2.4.0-py3-none-any.whl (135 kB)
+Requirement already satisfied: setuptools in /root/autodl-tmp/conda/envs/gr00t/lib/python3.10/site-packages (82.0.1)
+Installing collected packages: absl-py
+Successfully installed absl-py-2.4.0
